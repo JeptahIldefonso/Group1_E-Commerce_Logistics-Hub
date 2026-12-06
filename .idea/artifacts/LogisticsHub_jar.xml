@@ -1,0 +1,11 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="LogisticsHub:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/LogisticsHub_jar</output-path>
+    <root id="archive" name="LogisticsHub.jar">
+      <element id="module-output" name="DSAjava" />
+      <element id="directory" name="META-INF">
+        <element id="file-copy" path="$PROJECT_DIR$/src/META-INF/MANIFEST.MF" />
+      </element>
+    </root>
+  </artifact>
+</component>

@@ -19,9 +19,18 @@ submission/
 # NetBeans private configurations
 nbproject/private/
 
-# IntelliJ IDEA project files
-.idea/
-*.iml
+# IntelliJ IDEA project files (shared config tracked; user-local state ignored)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries
+.idea/shelf/
+.idea/httpRequests/
+.idea/queries/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/caches/
+.idea/libraries/
 out/
 
 # OS and Office temp lock files
