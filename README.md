@@ -76,6 +76,12 @@ Double-click `LogisticsHub.jar` or `run.bat`, or run in PowerShell / Command Pro
 java -jar LogisticsHub.jar
 ```
 
+### Open & Run in IntelliJ IDEA
+This repository includes shared IntelliJ IDEA project files (`DSAjava.iml`, `.idea/`, run configurations, and the `LogisticsHub:jar` artifact):
+1. In IntelliJ IDEA, choose **File -> New -> Project from Version Control...** and paste `https://github.com/JeptahIldefonso/Group1_E-Commerce_Logistics-Hub.git` (or **File -> Open...** on a cloned folder).
+2. If prompted for a missing SDK, click **Setup SDK** and select any **Java 17** JDK (`src/` and `test/` are already configured with UTF-8 encoding and Java 17 target bytecode).
+3. Select **Logistics Hub (App)** in the top run bar and click **Run** (or choose **FullSystemCheckupTest** / **ServiceTest** to run checks, or **Build -> Build Artifacts... -> LogisticsHub:jar -> Build** to generate `out/artifacts/LogisticsHub_jar/LogisticsHub.jar`).
+
 ### Compile & Run All 6 Test Suites
 ```powershell
 javac --release 17 -encoding UTF-8 -d bin (Get-ChildItem -Recurse -Filter *.java src).FullName
