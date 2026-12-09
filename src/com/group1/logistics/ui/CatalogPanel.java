@@ -203,7 +203,7 @@ public class CatalogPanel extends JPanel {
             handleSearch();
         });
 
-        JButton btnRefresh = UiTheme.createSecondaryButton("Refresh", new UiTheme.VectorIcon(UiTheme.IconType.REFRESH, 13), "Refresh live stock levels from inventory and queued orders");
+        JButton btnRefresh = UiTheme.createSecondaryButton("Refresh", new UiTheme.VectorIcon(UiTheme.IconType.REFRESH, 13), "Reset search/sort view and reload live stock levels from the BST");
         btnRefresh.addActionListener(e -> handleRefresh());
 
         btnAddProduct = UiTheme.createPrimaryButton("Add Product", new UiTheme.VectorIcon(UiTheme.IconType.PLUS, 13), "Open modal to add a new product");
@@ -559,8 +559,15 @@ public class CatalogPanel extends JPanel {
     }
 
     private void handleRefresh() {
+        clearSelectionState();
+        if (catalogTableModel.getSortMode() != CatalogTableModel.SORT_BY_SKU_ASC) {
+            catalogTableModel.setSortMode(CatalogTableModel.SORT_BY_SKU_ASC);
+        }
         mainFrame.refreshAll();
-        mainFrame.setFeedback(true, "Product stock levels refreshed.");
+        if (tblCatalog != null && tblCatalog.getRowCount() > 0) {
+            tblCatalog.scrollRectToVisible(tblCatalog.getCellRect(0, 0, true));
+        }
+        mainFrame.setFeedback(true, "Product catalog refreshed from BST.");
     }
 
     public void refreshTables() {
