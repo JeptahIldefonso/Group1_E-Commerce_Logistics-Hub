@@ -170,7 +170,6 @@ flowchart TD
 **What every button & control does:**
 - **`All` / `In Stock` / `Low / Out` badges:** Read-only counters showing total products, healthy items (`> 20` available), and low/out items (`0–20` available).
 - **Search Box + `Search` (`Enter` searches, `Esc` clears):** Highlights the matching row by numeric **Product Code** (via BST) or text inside **Product Name**.
-- **`Refresh`:** Recomputes live available stock (`shelf - waiting orders`) and updates all counters.
 - **`Add Product`:** Opens the **Add New Product** pop-up; inside it, **`Add Product`** registers a new unique item, and **`Cancel`** / **`×`** closes without saving.
 - **`Delete`:** Removes the highlighted table row after confirmation (`Yes` deletes it cleanly from the tree).
 - **`By Code` / `Stock: Low to High` / `Stock: High to Low` (plus clicking `Product Code`, `In Stock`, or `Status` column headers):** Switches row ordering between default Product Code ascending, fewest available stock first (out-of-stock at top), or highest stock first.
